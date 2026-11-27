@@ -14,6 +14,8 @@ pub mod share;
 pub mod nscrypto;
 /// Key-transparency canonical byte encodings and k-of-n cert verification.
 pub mod keylog;
+pub mod federation;
+pub mod p2p;
 pub mod flows;
 
 #[cfg(feature = "wasm")]
